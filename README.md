@@ -1,8 +1,19 @@
+<div align="center">
+
+<img src="docs/banner.svg" alt="dso-ai-runtime banner" width="1000">
+
 # DSO-AI Runtime
+
+### Streaming INT8 LLM inference engine (C++ + AVX2): static arenas, layer-by-layer disk streaming, zero-malloc-in-loop
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/dso-ai-runtime?sort=semver&color=blue)](https://github.com/kostyk348/dso-ai-runtime/releases)
 [![License](https://img.shields.io/badge/license-Apache-2.0-green)](https://github.com/kostyk348/dso-ai-runtime/blob/master/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/dso-ai-runtime?branch=master)](https://github.com/kostyk348/dso-ai-runtime/commits/master)
+
+</div>
+
+---
+
 
 High-performance, **zero-malloc-in-loop** C++ inference engine for transformer LLMs
 (Qwen2/Qwen2.5) and GGUF models (incl. hybrid SSM+Attention `qwen35`), with
