@@ -7,7 +7,7 @@
 ### Streaming INT8 LLM inference engine (C++ + AVX2): static arenas, layer-by-layer disk streaming, zero-malloc-in-loop
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/dso-ai-runtime?sort=semver&color=blue)](https://github.com/kostyk348/dso-ai-runtime/releases)
-[![License](https://img.shields.io/badge/license-Apache-2.0-green)](https://github.com/kostyk348/dso-ai-runtime/blob/master/LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-green)](https://github.com/kostyk348/dso-ai-runtime/blob/master/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/dso-ai-runtime?branch=master)](https://github.com/kostyk348/dso-ai-runtime/commits/master)
 
 </div>
